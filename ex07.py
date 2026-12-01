@@ -6,7 +6,7 @@
 # Parâmetros de entrada: 20 elementos inteiros para a matriz A.#
 # Valores de saída: Os elementos da matriz B com os            #
 # somatórios calculados.                                       #
-# Autor: [Seu Nome Completo]                                   #
+# Autor: Miguel Duccini Cunha de Freitas                                    #
 ################################################################
 
 matriz_a = []

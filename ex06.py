@@ -7,7 +7,7 @@
 # temperaturas em graus Celsius.                               #
 # Valores de saída: A menor temperatura, a maior temperatura e #
 # a média das temperaturas lidas.                              #
-# Autor: [Seu Nome Completo]                                   #
+# Autor: Miguel Duccini Cunha de Freitas                                    #
 ################################################################
 
 temperaturas = []
