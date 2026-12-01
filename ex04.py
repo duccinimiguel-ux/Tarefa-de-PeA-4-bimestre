@@ -8,7 +8,7 @@
 # comprimento (m) e a resposta para continuar (SIM/NÃO).       #
 # Valores de saída: A área individual de cada cômodo e o valor #
 # total acumulado da área residencial.                         #
-# Autor: [Seu Nome Completo]                                   #
+# Autor: Miguel Duccini Cunha de Freitas                                  #
 ################################################################
 
 area_total = 0

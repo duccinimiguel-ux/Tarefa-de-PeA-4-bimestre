@@ -7,7 +7,7 @@
 # usuário via teclado.                                         #
 # Valores de saída: O somatório, a média e o total de valores  #
 # lidos.                                                       #
-# Autor: [Seu Nome Completo]                                   #
+# Autor: Miguel Duccini Cunha de Freitas                                    #
 ################################################################
 
 soma = 0
@@ -26,3 +26,4 @@ if contador > 0:
     print(f"Média: {media:.2f}")
     print(f"Total de valores lidos: {contador}")
 else:
+    print("Nenhum valor positivo foi informado.")

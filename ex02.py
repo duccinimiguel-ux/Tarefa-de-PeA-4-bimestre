@@ -8,7 +8,7 @@
 # fixos definidos por regra matemática).                       #
 # Valores de saída: O somatório total de grãos de trigo no       #
 # tabuleiro de xadrez.                                         #
-# Autor: [Seu Nome Completo]                                   #
+# Autor: Miguel Duccini Cunha de Freitas                                    #
 ################################################################
 
 soma = 0
